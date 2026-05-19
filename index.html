@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Savinien Sénéchal</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <meta name="description" content="Portfolio Savinien Sénéchal">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="site-header">
+        <div class="container header-content">
+            <div class="logo">
+                <a href="#accueil">Savinien Sénéchal</a>
+            </div>
+            <nav aria-label="Navigation principale">
+                <ul class="nav-list">
+                    <li><a href="#apropos">À propos</a></li>
+                    <li><a href="#competences">Compétences</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Section Accueil / Hero -->
+    <main>
+        <section id="accueil" class="hero" aria-labelledby="titre-hero">
+            <div class="container hero-content">
+                <div>
+                    <h1 id="titre-hero">Savinien Sénéchal</h1>
+                    <p class="hero-subtitle">Développeur Web - HTML5 / CSS3</p>
+                    <p class="hero-text">
+                        Concepteur d'interfaces web simples, modernes et accessibles, respectant les bonnes pratiques du
+                        W3C.
+                    </p>
+                    <a class="btn-primary" href="#portfolio">Voir mes projets</a>
+                </div>
+                <figure class="hero-photo">
+                    <img src="images/logo1806.png" alt="Logo 18.06">
+                </figure>
+            </div>
+        </section>
+
+        <!-- Section À propos -->
+        <section id="apropos" class="section" aria-labelledby="titre-apropos">
+            <div class="container">
+                <h2 id="titre-apropos">À propos</h2>
+                <p>
+                    Étudiant en 1ère année d'informatique à l'école 18.06 de Molsheim, je suis actuellement débutant en
+                    développement d'interfaces web.
+                    Ce portfolio a été réalisé en HTML5 et CSS3, sans JavaScript, dans le cadre d'un projet évalué.
+                </p>
+                <p>
+                    L'objectif de ce projet est donc de mettre en pratique les connaissances accumulées durant cette
+                    première année.
+                </p>
+            </div>
+        </section>
+
+        <!-- Section Compétences -->
+        <section id="competences" class="section section-alt" aria-labelledby="titre-competences">
+            <div class="container">
+                <h2 id="titre-competences">Compétences</h2>
+                <div class="skills-grid">
+                    <article class="skill-card">
+                        <h3>HTML5</h3>
+                        <ul>
+                            <li>Structure sémantique</li>
+                            <li>Balises adaptées au contenu</li>
+                            <li>Formulaires accessibles</li>
+                            <li>Respect des standards W3C</li>
+                        </ul>
+                    </article>
+                    <article class="skill-card">
+                        <h3>CSS3</h3>
+                        <ul>
+                            <li>Mise en page moderne</li>
+                            <li>Flexbox & Grid</li>
+                            <li>Animations simples</li>
+                            <li>Gestion des couleurs et typographies</li>
+                        </ul>
+                    </article>
+                    <article class="skill-card">
+                        <h3>Responsive design</h3>
+                        <ul>
+                            <li>Approche mobile-first</li>
+                            <li>Adaptation multi-écrans</li>
+                            <li>Hiérarchie visuelle claire</li>
+                            <li>Bonnes pratiques </li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Portfolio -->
+        <section id="portfolio" class="section" aria-labelledby="titre-portfolio">
+            <div class="container">
+                <h2 id="titre-portfolio">Portfolio</h2>
+                <p class="section-intro">
+                    Voici quelques-uns des projets réalisés durant cette année au 18.06.
+                </p>
+                <div class="projects-grid">
+
+                    <div class="project-block">
+                        <article class="project-card">
+                            <img src="images/robotmania.png" alt="Image de robot">
+                        </article>
+                        <div class="project-text">
+                            <h3>Robotmania</h3>
+                            <p>Projet de jeu vidéo écrit en Python et jouable depuis Pygame, Robotmania est un jeu type
+                                arcade où des robots combattent pour la gloire dans une arène futuriste</p>
+                        </div>
+                    </div>
+
+                    <div class="project-block">
+                        <article class="project-card">
+                            <img src="images/IOT.png" alt="Schéma IOT">
+                        </article>
+                        <div class="project-text">
+                            <h3>IOT Reflexe Alpine</h3>
+                            <p>Regroupant toutes les compétences acquises durant l'année, le jeu de réflexe sur le thème
+                                de la F1 est
+                                un projet fil rouge. De la conception du protoype avec Arduino à la mise en place d'un
+                                dashboard web interactif en HTML/CSS, le projet IOT est un challenge sur le long terme.
+                                Venez tester vos réflexes ! </p>
+                        </div>
+                    </div>
+
+                    <div class="project-block">
+                        <article class="project-card">
+                            <img src="images/brain.png" alt="Cerveau cosmique">
+                        </article>
+                        <div class="project-text">
+                            <h3>NeuraScript</h3>
+                            <p>NeuraScript est un langage conçu pour rendre la création d'interfaces web aussi fluide
+                                qu'un signal électrique.
+                                Inspiré des réseaux neuronaux, il permet de définir des composants et des comportements
+                                comme si l'interface réagissait d'elle-même.
+                                Chaque instruction déclenche une action claire, presque instinctive, donnant
+                                l'impression que le code “comprend” ce que l'utilisateur attend.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Section Contact -->
+        <section id="contact" class="section section-alt" aria-labelledby="titre-contact">
+            <div class="container">
+                <h2 id="titre-contact">Contact</h2>
+                <p class="section-intro">
+                    Vous pouvez me contacter via ce formulaire. Les champs marqués d'un astérisque (*) sont
+                    obligatoires.
+                </p>
+
+                <form class="contact-form" action="#" method="post" aria-label="Formulaire de contact">
+                    <div class="form-group">
+                        <label for="nom">Nom *</label>
+                        <input type="text" id="nom" name="nom" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">E-mail *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="sujet">Sujet *</label>
+                        <input type="text" id="sujet" name="sujet" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-primary">Envoyer</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pied de page -->
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <p>© 2026 - Savinien "Maverick" Sénéchal. Tous droits réservés.</p>
+            <p><a href="#accueil">Retour en haut de page</a></p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
